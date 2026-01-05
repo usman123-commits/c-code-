@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build and Run C++ (URCT FINAL)",
+      "type": "shell",
+      "command": "bash",
+      "args": [
+        "-c",
+        "g++ $(cygpath \"${fileDirname}/${fileBasename}\") -o $(cygpath \"${fileDirname}/${fileBasenameNoExtension}.exe\") && $(cygpath \"${fileDirname}/${fileBasenameNoExtension}.exe\")"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}
